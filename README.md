@@ -1,6 +1,5 @@
 # Audiometer System
 
-**Ankara University · Group 12 · Spring 2026**
 
 A Java Swing desktop application for an audiometer prototype simulated in Proteus. It sends tone commands over a serial connection, tracks button responses and plots separate audiograms for the left and right ears.
 
